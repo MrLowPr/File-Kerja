@@ -1,0 +1,1 @@
+powershell -NoProfile -ExecutionPolicy Bypass -File wi.ps1 -DryRun

